@@ -7,7 +7,7 @@ A production-style, mobile-responsive, static website for publishing **research-
 - Home page, full archive with client-side search, individual prediction pages, methodology, about, privacy and custom 404.
 - Semantic HTML, no client-side render dependency, SEO-friendly descriptions and social metadata.
 - `robots.txt`, security headers, and **conditional** `sitemap.xml` and canonical links once the *real* public domain/subdomain is known.
-- One authentic research record, now settled as PSG 2–2 Roma (loss). No fabricated win rates or ROI.
+- Public historical and experimental research records; results are calculated from the stored records. No fabricated win rates or ROI.
 - A build script using only Node built-ins (no `npm install` necessary).
 
 ## Start locally
@@ -78,3 +78,16 @@ For a more advanced dynamic site later, the same data can be ported into Astro. 
 - Do not label older user-approved exceptions as automatically cleared value picks.
 - For Cloudflare Pages connect the repository root with build command `npm run build` and output directory `dist`. If you choose a Pages build image without a modern Node version, set `NODE_VERSION=22`.
 - Once the real `.pages.dev` address is assigned, set `siteUrl` in `site.config.json` to that exact HTTPS address and push an update; canonical tags and `sitemap.xml` will then be generated.
+
+## Current daily workflow — Team Watchlist (from 28 Nov 2026)
+
+When the requested day/date is supplied, use this same experimental model without changing its criteria after individual results:
+
+1. Screen fixtures across the watchlist (major leagues and lower divisions); include preseason top-four/title/promotion contenders and strong current-season teams, keeping the two categories distinct.
+2. Compare the last three completed fixtures for both sides: possession, shots, shots on target, corners, xG/xGA if available, strength of opponents, and points dropped. Distinguish league and cup matches and contextualize home/away form.
+3. Check squad availability, lineups when published, schedule/rest, and credible local or official sources. Do not treat a supposed obligation to win as evidence.
+4. Select only supported 1X2 research forecasts, with English technical explanations and risks. Record sources, time and decimal odds before kickoff; missing values stay null. Do not invent model probability or EV. Retrospective prices must remain in separate reference fields and must be labelled.
+5. Publish dated research records and analyses without overwriting prior selections, and verify final results before settlement. Use one virtual unit per individual forecast for the theoretical ledger; distinguish retrospective and prospectively recorded prices. No actual stakes.
+6. Maintain the archive totals across all methodologies and report the Team Watchlist cohort separately. Evaluate the first 100 forecasts without changing the model after one day. No guarantee of daily picks or profitability.
+
+The previous strict EV screen remains applicable only to separately validated value picks, not the experimental Team Watchlist forecasts.

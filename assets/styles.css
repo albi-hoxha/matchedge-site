@@ -26,3 +26,6 @@
 .analysis-sources a:hover{color:#d3f3af}
 .price-footnote{margin-top:20px;font-size:12px;opacity:.78}
 @media (max-width:690px){.analysis-grid{grid-template-columns:1fr}.analysis-factor{padding:18px}.analysis-lead{font-size:15.5px}.editorial-analysis{margin-top:28px}.analysis-verdict{padding:18px}}
+
+/* Archive result treatments: color plus explicit Won/Lost labels. */
+.pill.result-won{color:#b7f7bb;background:#153d2a;border-color:#397c52}.pill.result-lost{color:#ffc0c0;background:#47252e;border-color:#a65360}.archive-won td{background:rgba(40,130,79,.13)}.archive-lost td{background:rgba(166,60,70,.13)}.archive-won td:first-child{box-shadow:inset 4px 0 #62c787}.archive-lost td:first-child{box-shadow:inset 4px 0 #e37e86}.archive-summary{margin:24px 0;display:grid;grid-template-columns:2fr repeat(4,1fr);gap:14px;align-items:center;padding:22px;border:1px solid var(--stroke);border-radius:16px;background:var(--surface)}.archive-summary strong{display:block;font-size:1.8rem;line-height:1.2;font-weight:850;font-variant-numeric:tabular-nums}.archive-summary-main strong{font-size:2.4rem;margin:4px 0}.archive-summary .caption{display:block;margin-top:5px}.result-text-won{color:#b7f7bb}.result-text-lost{color:#ffc0c0}@media(max-width:650px){.archive-summary{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding:18px}.archive-summary-main{grid-column:1/-1}}
