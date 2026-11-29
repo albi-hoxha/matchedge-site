@@ -217,5 +217,177 @@
       }
     ],
     "editorial_note": "Experimental Team Watchlist forecast; three-match data snapshot from pre-match research. No calibrated MatchEdge probability, verified odds or expected value is claimed. Official starting lineups were not yet verified. The result will be logged separately."
+  },
+  "6": {
+    "headline": "Sustained chance creation and defensive control",
+    "summary": "Union are our featured Team Watchlist forecast. Their recent chance creation and defensive figures support a home-win hypothesis, although Gent are a strong opponent rather than an easy fixture.",
+    "factors": [
+      {
+        "title": "Recent attacking production",
+        "body": "Across the three-match pre-match research sample, Union averaged 24 shots, 6.7 on target, 8.3 corners and 2.24 xG, compared with Gent's 12.3 shots, 4.3 on target, 5.7 corners and 1.51 xG."
+      },
+      {
+        "title": "Defensive comparison",
+        "body": "Union's recent average xGA was 0.89 against Gent's 1.54. Their positive xG balance is consistent with strong underlying performances."
+      },
+      {
+        "title": "Dropped points and league strength",
+        "body": "Union recorded 32 points and 31 goals from 12 league fixtures. Their 2–2 draw against Lech Poznan came despite strong attacking numbers. They return to domestic action at home."
+      }
+    ],
+    "risks": [
+      "Gent are fourth and only four points behind Union in the researched standings.",
+      "Three of the four previous meetings were draws according to our pre-match review.",
+      "Recent averages mix competitions; starting lineups were not confirmed."
+    ],
+    "verdict": "Home win (1). Union's relative chance creation, defensive control and home setting support the qualitative forecast. No calibrated probability or verified value edge is claimed.",
+    "sources": [
+      {
+        "label": "Statz — Union team statistics",
+        "url": "https://statz.ai/team/union-saint-gilloise"
+      },
+      {
+        "label": "Statz — Gent team statistics",
+        "url": "https://statz.ai/team/gent"
+      },
+      {
+        "label": "Statz — match preview",
+        "url": "https://statz.ai/h2h/union-sg-vs-gent/19725996"
+      },
+      {
+        "label": "TipsterArea — pre-match bookmaker-average prices",
+        "url": "https://tipsterarea.com/matches/date-29-11-2026"
+      }
+    ],
+    "editorial_note": "Experimental Team Watchlist forecast based on the 29 November morning research snapshot, not a calibrated probability or verified EV assessment. Three-match averages are descriptive; final starting lineups and some xGA data were unavailable. Recorded odds are reference averages, not guaranteed executable prices. One virtual unit per forecast; no real stakes."
+  },
+  "7": {
+    "headline": "Domestic strength after a demanding European match",
+    "summary": "Dinamo's away-win hypothesis rests on the difference in attacking output and Gorica's recent defensive difficulties, rather than an assumption that a rebound is inevitable.",
+    "factors": [
+      {
+        "title": "Relative recent performance",
+        "body": "Our three-match sample gave Dinamo 21.7 shots and 6.7 on target per match against Gorica's 7.3 and 2.0. Dinamo also averaged 7.3 corners against Gorica's 5.0."
+      },
+      {
+        "title": "Opponent-adjusted form",
+        "body": "Dinamo lost to Bayer Leverkusen in Europe after domestic victories over Istra and Varaždin. Gorica entered the fixture after three consecutive defeats in the researched sample."
+      },
+      {
+        "title": "Team context",
+        "body": "Dinamo's coach discussed returning to domestic action with fresh players and high intensity. The league standings and recent attacking output support the away-win hypothesis."
+      }
+    ],
+    "risks": [
+      "Dinamo's coach explicitly planned rotation following the European match.",
+      "An away fixture and a short recovery period add uncertainty.",
+      "Comparable xG and xGA figures were unavailable; the low price does not establish positive expected value."
+    ],
+    "verdict": "Away win (2). The difference in recent attacking production is the central football argument. This is an experimental research forecast.",
+    "sources": [
+      {
+        "label": "Dinamo — official pre-match coach comments",
+        "url": "https://gnkdinamo.hr/en/news/trener-leko-zelimo-maksimalnu-mobilizaciju-vjerujem-da-cemo-se-vratiti-na-pobjednicke-staze"
+      },
+      {
+        "label": "Statz — Dinamo team statistics",
+        "url": "https://statz.ai/team/dinamo-zagreb"
+      },
+      {
+        "label": "Statz — Gorica team statistics",
+        "url": "https://statz.ai/team/gorica"
+      },
+      {
+        "label": "TipsterArea — pre-match bookmaker-average prices",
+        "url": "https://tipsterarea.com/matches/date-29-11-2026"
+      }
+    ],
+    "editorial_note": "Experimental Team Watchlist forecast based on the 29 November morning research snapshot, not a calibrated probability or verified EV assessment. Three-match averages are descriptive; final starting lineups and some xGA data were unavailable. Recorded odds are reference averages, not guaranteed executable prices. One virtual unit per forecast; no real stakes."
+  },
+  "8": {
+    "headline": "A positive chance-creation profile despite dropped points",
+    "summary": "Jagiellonia return home after difficult recent fixtures. The forecast tests whether their stronger underlying attacking production translates into a domestic home win.",
+    "factors": [
+      {
+        "title": "Recent attacking comparison",
+        "body": "Our three-match research snapshot showed Jagiellonia averaging 17 shots, five on target and 1.82 xG against Radomiak's 14 shots, 4.3 on target and 1.15 xG."
+      },
+      {
+        "title": "Performance versus results",
+        "body": "Jagiellonia's defeat against Cracovia came with 2.27 xG in the reviewed data, and their European trip to Sunderland ended in a draw. Those results do not alone establish a decline in attacking quality."
+      },
+      {
+        "title": "Home setting",
+        "body": "Jagiellonia return to their home ground after the European away fixture. Their recent chance creation provides a stronger argument than possession alone."
+      }
+    ],
+    "risks": [
+      "Radomiak took seven points from their last three league matches in the reviewed data.",
+      "European travel and recovery may affect the hosts.",
+      "The sample is small, mixes competitions and has incomplete defensive metrics; final lineups were not confirmed."
+    ],
+    "verdict": "Home win (1). The forecast is supported by comparative attacking output but remains uncertain against an in-form opponent.",
+    "sources": [
+      {
+        "label": "Statz — Jagiellonia team statistics",
+        "url": "https://statz.ai/team/jagiellonia-bialystok"
+      },
+      {
+        "label": "Statz — Radomiak team statistics",
+        "url": "https://statz.ai/team/radomiak-radom"
+      },
+      {
+        "label": "Statz — league fixtures",
+        "url": "https://statz.ai/competitions/ekstraklasa/fixtures?date=29-11-2026"
+      },
+      {
+        "label": "TipsterArea — pre-match bookmaker-average prices",
+        "url": "https://tipsterarea.com/matches/date-29-11-2026"
+      }
+    ],
+    "editorial_note": "Experimental Team Watchlist forecast based on the 29 November morning research snapshot, not a calibrated probability or verified EV assessment. Three-match averages are descriptive; final starting lineups and some xGA data were unavailable. Recorded odds are reference averages, not guaranteed executable prices. One virtual unit per forecast; no real stakes."
+  },
+  "9": {
+    "headline": "Strong attacking production and home advantage",
+    "summary": "Roma's home-win hypothesis is supported by recent attacking indicators and domestic form. Monza's latest result is a reminder that the visiting side cannot be dismissed.",
+    "factors": [
+      {
+        "title": "Chance creation",
+        "body": "Our recent three-match sample gave Roma 20 shots, 7.3 on target, eight corners and 2.77 xG per match. Monza averaged 13.7 shots, 5.3 on target, four corners and 1.99 xG."
+      },
+      {
+        "title": "Recent form",
+        "body": "Roma entered the fixture with four successive league wins in the researched form record and a 2–2 European draw away to PSG."
+      },
+      {
+        "title": "Home and opponent context",
+        "body": "The fixture takes place at the Stadio Olimpico. Roma's recent attacking production supports a home-win hypothesis, but the price is short."
+      }
+    ],
+    "risks": [
+      "Monza recently defeated Fiorentina 3–0 and have meaningful attacking output.",
+      "Roma may rotate following their European fixture.",
+      "The very short price does not establish an edge. Final lineups were not verified."
+    ],
+    "verdict": "Home win (1). Strong recent attacking output supports this sporting forecast, not a guaranteed result or verified financial advantage.",
+    "sources": [
+      {
+        "label": "Statz — Roma vs Monza match preview",
+        "url": "https://statz.ai/h2h/roma-vs-monza/19713492"
+      },
+      {
+        "label": "Statz — predicted lineups",
+        "url": "https://statz.ai/h2h/roma-vs-monza/19713492/lineups"
+      },
+      {
+        "label": "Statz — Serie A fixture list",
+        "url": "https://statz.ai/competitions/serie-a/fixtures"
+      },
+      {
+        "label": "TipsterArea — pre-match bookmaker-average prices",
+        "url": "https://tipsterarea.com/matches/date-29-11-2026"
+      }
+    ],
+    "editorial_note": "Experimental Team Watchlist forecast based on the 29 November morning research snapshot, not a calibrated probability or verified EV assessment. Three-match averages are descriptive; final starting lineups and some xGA data were unavailable. Recorded odds are reference averages, not guaranteed executable prices. One virtual unit per forecast; no real stakes."
   }
 }
