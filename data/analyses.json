@@ -389,5 +389,99 @@
       }
     ],
     "editorial_note": "Experimental Team Watchlist forecast based on the 29 November morning research snapshot, not a calibrated probability or verified EV assessment. Three-match averages are descriptive; final starting lineups and some xGA data were unavailable. Recorded odds are reference averages, not guaranteed executable prices. One virtual unit per forecast; no real stakes."
+  },
+  "10": {
+    "headline": "Braga's attacking momentum meets Casa Pia's difficult home record",
+    "summary": "Our featured Team Watchlist forecast favours Braga on the strength of their recent results, chance creation and Casa Pia's defensive record at home. It remains an experimental sporting forecast rather than a validated value selection.",
+    "factors": [
+      {
+        "title": "Recent performance",
+        "body": "Braga won their last three reviewed fixtures: 4–0 against KuPS, 2–0 against Vitória Guimarães and 1–0 against Rio Ave. Their recent three-match research sample averaged 15 attempts, 5.3 shots on target and 9.3 corners, compared with Casa Pia's 11.3, 3.0 and 3.0."
+      },
+      {
+        "title": "Chance quality",
+        "body": "The available two-match xG sample averaged 2.09 for Braga and 0.91 for Casa Pia. Cup xG is missing, so these are incomplete descriptive figures and not a calibrated win probability."
+      },
+      {
+        "title": "Venue and squad context",
+        "body": "Casa Pia lost all five previous home league matches in the reviewed season, conceding 15 goals and scoring once. Captain Ricardo Horta is expected to return to Braga's starting eleven."
+      }
+    ],
+    "risks": [
+      "Braga played in Europe four days earlier and have won only two of six away league matches.",
+      "The final starting lineups are not confirmed.",
+      "The external Statz model estimates a 59.3% away-win probability, below the approximately 67.6% break-even probability at 1.48. This is a material warning against interpreting the forecast as positive expected value."
+    ],
+    "verdict": "Away win (2). The relative attacking output and home/away context support the qualitative forecast, but neither a win nor a financial edge is guaranteed.",
+    "sources": [
+      {
+        "label": "Sports Mole — pre-match preview and team news",
+        "url": "https://www.sportsmole.co.uk/football/braga/preview/casa-pia-vs-braga-prediction-team-news-lineups_610091.html"
+      },
+      {
+        "label": "Statz — Braga team statistics",
+        "url": "https://statz.ai/team/sporting-braga"
+      },
+      {
+        "label": "Statz — Casa Pia team statistics",
+        "url": "https://statz.ai/team/casa-pia"
+      },
+      {
+        "label": "Statz — external model benchmark",
+        "url": "https://statz.ai/betting/football-predictions-today"
+      },
+      {
+        "label": "TipsterArea — league programme and reference prices",
+        "url": "https://tipsterarea.com/program/portugal/primeira-liga"
+      }
+    ],
+    "editorial_note": "Experimental Team Watchlist forecast. Three-match averages are descriptive; xG coverage is limited to two matches per team. No calibrated MatchEdge probabilities or expected value are claimed. External model estimates are benchmarks only. One virtual unit per forecast; no real stakes."
+  },
+  "11": {
+    "headline": "Domestic strength following a difficult European defeat",
+    "summary": "Benfica's domestic form, home advantage and greater attacking volume support the home-win hypothesis. The recent European defeat is context, not proof that a rebound is due.",
+    "factors": [
+      {
+        "title": "Opponent-adjusted form",
+        "body": "Benfica returned from a 0–4 European defeat against Viktoria Plzeň after wins over Torreense (3–1) and Estrela Amadora (3–2). They entered this round with four consecutive league wins."
+      },
+      {
+        "title": "Recent performance comparison",
+        "body": "Our three-match research snapshot recorded Benfica averaging 63.3% possession, 18.3 shots, five on target and 8.7 corners, compared with Famalicão's 45%, 8.7 shots, 3.3 on target and four corners. Available two-match xG averages were 0.97 and 0.63 respectively; cup data are incomplete."
+      },
+      {
+        "title": "Home and season context",
+        "body": "Benfica's stronger season-long attacking production and home setting favour the hosts. Their coach stressed discipline against a side that has already challenged strong domestic opponents."
+      }
+    ],
+    "risks": [
+      "Famalicão have had a longer recovery period and have shown they can compete with strong opponents.",
+      "The recent xG sample does not indicate overwhelming chance quality. Starting lineups are not yet confirmed.",
+      "The external Statz model estimates 75% home-win probability, below the 85.5% break-even probability at 1.17. The short price offers no demonstrated financial edge."
+    ],
+    "verdict": "Home win (1). This is an experimental team-performance forecast and not a verified value pick.",
+    "sources": [
+      {
+        "label": "SL Benfica — official coach preview",
+        "url": "https://media.slbenfica.pt/en-us/agora/noticias/2026/11/29/futebol-marco-silva-antevisao-jogo-benfica-famalicao-12-jornada-liga-betclic"
+      },
+      {
+        "label": "Sports Mole — form and team news",
+        "url": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-famalicao-prediction-team-news-lineups_610090.html"
+      },
+      {
+        "label": "Statz — Benfica team statistics",
+        "url": "https://statz.ai/team/benfica"
+      },
+      {
+        "label": "Statz — external match simulation",
+        "url": "https://statz.ai/betting/match-simulator/19736751"
+      },
+      {
+        "label": "TipsterArea — league programme and reference prices",
+        "url": "https://tipsterarea.com/program/portugal/primeira-liga"
+      }
+    ],
+    "editorial_note": "Experimental Team Watchlist forecast. Three-match averages are descriptive; xG coverage is limited to two matches per team. No calibrated MatchEdge probabilities or expected value are claimed. External model estimates are benchmarks only. One virtual unit per forecast; no real stakes."
   }
 }
