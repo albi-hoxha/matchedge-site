@@ -1,0 +1,83 @@
+{
+  "withdrawn_at_local": "2026-11-30T10:43:38+01:00",
+  "reason": "Withdrawn before scheduled kickoff at the site owner's request: decimal odds 1.17 considered too short. Excluded from active predictions and performance statistics; original published record retained for audit.",
+  "original_prediction": {
+    "id": 11,
+    "match_date": "2026-11-30",
+    "kick_off_local": "21:15",
+    "timezone": "Europe/Tirane",
+    "competition": "Primeira Liga",
+    "home_team": "SL Benfica",
+    "away_team": "FC Famalicão",
+    "market": "1X2",
+    "selection": "1",
+    "selected_team": "SL Benfica",
+    "decimal_odds": 1.17,
+    "market_odds_1x2": {
+      "home": 1.17,
+      "draw": 7.69,
+      "away": 14.9
+    },
+    "odds_source_url": "https://tipsterarea.com/program/portugal/primeira-liga",
+    "odds_observed_at_local": "2026-11-30T10:37:06+01:00",
+    "odds_note": "Pre-match bookmaker-average reference price from TipsterArea's league programme, observed before kickoff; not a verified executable quote.",
+    "model_probability": null,
+    "ev_pct": null,
+    "research_only": true,
+    "model_version": "team-watchlist-v1",
+    "featured": false,
+    "status": "pending",
+    "final_home_goals": null,
+    "final_away_goals": null,
+    "net_units": null,
+    "stake_units": 1,
+    "saved_at_local": "2026-11-30T10:37:06+01:00"
+  },
+  "original_analysis": {
+    "headline": "Domestic strength following a difficult European defeat",
+    "summary": "Benfica's domestic form, home advantage and greater attacking volume support the home-win hypothesis. The recent European defeat is context, not proof that a rebound is due.",
+    "factors": [
+      {
+        "title": "Opponent-adjusted form",
+        "body": "Benfica returned from a 0–4 European defeat against Viktoria Plzeň after wins over Torreense (3–1) and Estrela Amadora (3–2). They entered this round with four consecutive league wins."
+      },
+      {
+        "title": "Recent performance comparison",
+        "body": "Our three-match research snapshot recorded Benfica averaging 63.3% possession, 18.3 shots, five on target and 8.7 corners, compared with Famalicão's 45%, 8.7 shots, 3.3 on target and four corners. Available two-match xG averages were 0.97 and 0.63 respectively; cup data are incomplete."
+      },
+      {
+        "title": "Home and season context",
+        "body": "Benfica's stronger season-long attacking production and home setting favour the hosts. Their coach stressed discipline against a side that has already challenged strong domestic opponents."
+      }
+    ],
+    "risks": [
+      "Famalicão have had a longer recovery period and have shown they can compete with strong opponents.",
+      "The recent xG sample does not indicate overwhelming chance quality. Starting lineups are not yet confirmed.",
+      "The external Statz model estimates 75% home-win probability, below the 85.5% break-even probability at 1.17. The short price offers no demonstrated financial edge."
+    ],
+    "verdict": "Home win (1). This is an experimental team-performance forecast and not a verified value pick.",
+    "sources": [
+      {
+        "label": "SL Benfica — official coach preview",
+        "url": "https://media.slbenfica.pt/en-us/agora/noticias/2026/11/29/futebol-marco-silva-antevisao-jogo-benfica-famalicao-12-jornada-liga-betclic"
+      },
+      {
+        "label": "Sports Mole — form and team news",
+        "url": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-famalicao-prediction-team-news-lineups_610090.html"
+      },
+      {
+        "label": "Statz — Benfica team statistics",
+        "url": "https://statz.ai/team/benfica"
+      },
+      {
+        "label": "Statz — external match simulation",
+        "url": "https://statz.ai/betting/match-simulator/19736751"
+      },
+      {
+        "label": "TipsterArea — league programme and reference prices",
+        "url": "https://tipsterarea.com/program/portugal/primeira-liga"
+      }
+    ],
+    "editorial_note": "Experimental Team Watchlist forecast. Three-match averages are descriptive; xG coverage is limited to two matches per team. No calibrated MatchEdge probabilities or expected value are claimed. External model estimates are benchmarks only. One virtual unit per forecast; no real stakes."
+  }
+}
