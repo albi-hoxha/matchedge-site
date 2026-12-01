@@ -436,5 +436,99 @@
       }
     ],
     "editorial_note": "Experimental Team Watchlist forecast. Three-match averages are descriptive; xG coverage is limited to two matches per team. No calibrated MatchEdge probabilities or expected value are claimed. External model estimates are benchmarks only. One virtual unit per forecast; no real stakes."
+  },
+  "12": {
+    "headline": "Leicester's superior recent chance creation faces a competitive away fixture",
+    "summary": "The featured Team Watchlist forecast favours Leicester on comparative league performances, while recognising that Cambridge are close in the standings and have home advantage.",
+    "factors": [
+      {
+        "title": "Recent attacking output",
+        "body": "Our three-match league sample averaged 17 attempts, five shots on target and 2.56 xG for Leicester, compared with Cambridge's 10.3 attempts, two on target and 1.22 xG."
+      },
+      {
+        "title": "Territorial pressure",
+        "body": "Leicester averaged 66% possession and 5.7 corners versus Cambridge's 42.7% and 3.3 corners. These descriptive figures support the attacking comparison, but possession alone does not establish superiority."
+      },
+      {
+        "title": "Form and away record",
+        "body": "Leicester collected seven points in the latest three league games and 11 in the latest five. Their relatively resilient away record supports the hypothesis."
+      }
+    ],
+    "risks": [
+      "Cambridge won their local derby against Peterborough at the weekend and are only two points behind Leicester.",
+      "Leicester have reported squad absences and the starting lineups have not been verified.",
+      "External probability estimates vary considerably. At 1.96 the break-even win probability is about 51.0%; no calibrated MatchEdge probability or positive expected value has been established."
+    ],
+    "verdict": "Away win (2). Leicester's stronger recent attacking indicators support an experimental sporting forecast, not a guaranteed outcome.",
+    "sources": [
+      {
+        "label": "Statz — Leicester team statistics",
+        "url": "https://statz.ai/team/leicester-city"
+      },
+      {
+        "label": "Statz — Cambridge team statistics",
+        "url": "https://statz.ai/team/cambridge-united"
+      },
+      {
+        "label": "Sports Mole — match preview and squad news",
+        "url": "https://www.sportsmole.co.uk/football/cambridge-united/preview/cambridge-vs-leicester-prediction-team-news-lineups_610127.html"
+      },
+      {
+        "label": "Football Simulator — alternative probability benchmark",
+        "url": "https://thefootballsimulator.com/football-predictions/2026-12-01"
+      },
+      {
+        "label": "TipsterArea — pre-match reference odds",
+        "url": "https://tipsterarea.com/matches/date-01-12-2026"
+      }
+    ],
+    "editorial_note": "Experimental Team Watchlist forecast. Recent figures are descriptive three-match league averages from the earlier research snapshot; not calibrated win probabilities. No verified positive EV or actual stakes. One virtual unit per forecast."
+  },
+  "13": {
+    "headline": "Stockport's underlying performance after dropped points",
+    "summary": "The away-win hypothesis tests whether Stockport's strong attacking output persists after their recent defeat, against a Mansfield side experiencing a difficult league run.",
+    "factors": [
+      {
+        "title": "Recent attacking indicators",
+        "body": "The three-match league sample averaged 15.3 shots, six on target, 8.3 corners and 1.58 xG for Stockport, versus Mansfield's 10.3 shots, 3.3 on target, 3.3 corners and 0.97 xG."
+      },
+      {
+        "title": "Performance versus result",
+        "body": "Stockport's 1–2 defeat against Leyton Orient came despite 18 attempts, eight on target and 12 corners in our reviewed statistics. This supports continued monitoring of their attacking performance rather than assuming a win is due."
+      },
+      {
+        "title": "Season and form context",
+        "body": "Stockport lead League One with 32 points, while Mansfield have struggled to win recent league fixtures. Stockport collected six points in the last three league games compared with Mansfield's two."
+      }
+    ],
+    "risks": [
+      "Mansfield have a resilient home league record, with just one defeat in the seven home games reviewed.",
+      "Stockport won four of eight away league fixtures in the reviewed record; both teams have a short recovery period.",
+      "At 1.76 the break-even probability is about 56.8%. External estimates disagree, so the forecast is not a verified financial edge."
+    ],
+    "verdict": "Away win (2). Stockport's comparative attacking production supports the qualitative hypothesis, with material draw and home-resistance risks.",
+    "sources": [
+      {
+        "label": "Statz — Stockport team statistics",
+        "url": "https://statz.ai/team/stockport-county"
+      },
+      {
+        "label": "Statz — Mansfield team statistics",
+        "url": "https://statz.ai/team/mansfield-town"
+      },
+      {
+        "label": "Sports Mole — match preview and squad news",
+        "url": "https://www.sportsmole.co.uk/football/mansfield-town/preview/mansfield-vs-stockport-prediction-team-news-lineups_610191.html"
+      },
+      {
+        "label": "Football Simulator — alternative probability benchmark",
+        "url": "https://thefootballsimulator.com/football-predictions/2026-12-01"
+      },
+      {
+        "label": "TipsterArea — pre-match reference odds",
+        "url": "https://tipsterarea.com/matches/date-01-12-2026"
+      }
+    ],
+    "editorial_note": "Experimental Team Watchlist forecast. Recent figures are descriptive three-match league averages from the earlier research snapshot; not calibrated win probabilities. No verified positive EV or actual stakes. One virtual unit per forecast."
   }
 }
