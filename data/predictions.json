@@ -335,12 +335,15 @@
     "research_only": true,
     "model_version": "team-watchlist-v1",
     "featured": true,
-    "status": "pending",
-    "final_home_goals": null,
-    "final_away_goals": null,
-    "net_units": null,
+    "status": "lost",
+    "final_home_goals": 3,
+    "final_away_goals": 0,
+    "net_units": -1,
     "stake_units": 1,
-    "saved_at_local": "2026-12-01T13:16:10+01:00"
+    "saved_at_local": "2026-12-01T13:16:10+01:00",
+    "result_source_url": "https://www.livescore.mobi/football/2026-12-01/",
+    "secondary_result_source_url": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-one",
+    "settled_date": "2026-12-02"
   },
   {
     "id": 13,
@@ -367,11 +370,14 @@
     "research_only": true,
     "model_version": "team-watchlist-v1",
     "featured": false,
-    "status": "pending",
-    "final_home_goals": null,
-    "final_away_goals": null,
-    "net_units": null,
+    "status": "won",
+    "final_home_goals": 0,
+    "final_away_goals": 2,
+    "net_units": 0.76,
     "stake_units": 1,
-    "saved_at_local": "2026-12-01T13:16:10+01:00"
+    "saved_at_local": "2026-12-01T13:16:10+01:00",
+    "result_source_url": "https://www.livescore.mobi/football/2026-12-01/",
+    "secondary_result_source_url": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-one",
+    "settled_date": "2026-12-02"
   }
 ]
