@@ -530,5 +530,40 @@
       }
     ],
     "editorial_note": "Experimental Team Watchlist forecast. Recent figures are descriptive three-match league averages from the earlier research snapshot; not calibrated win probabilities. No verified positive EV or actual stakes. One virtual unit per forecast."
+  },
+  "14": {
+    "headline": "Newcastle home-win hypothesis against a struggling Manchester United",
+    "summary": "An experimental exception to the original team watchlist, approved by the site owner. Newcastle's opponent's recent defensive difficulties and an independent model benchmark support testing the home-win hypothesis.",
+    "factors": [
+      {
+        "title": "Opponent form",
+        "body": "Opta reports that Manchester United are winless in ten successive league games and have lost their last two league games by four goals each."
+      },
+      {
+        "title": "Venue context",
+        "body": "Newcastle have won their four most recent home league meetings with Manchester United. Historical head-to-head results are not a guarantee of future performance."
+      },
+      {
+        "title": "Independent benchmark",
+        "body": "Opta's pre-match simulation assigns Newcastle a 50.8% win probability, against a mathematical break-even threshold of 41.7% at the recorded 2.40 reference price. This is not a calibrated MatchEdge probability or evidence of a proven financial edge."
+      }
+    ],
+    "risks": [
+      "Newcastle's recent performances have been inconsistent; their most recent league win at Brighton came despite a 6–26 shot disadvantage.",
+      "Manchester United may change their starting lineup. Confirmed lineups and the complete three-match statistical comparison were not verified.",
+      "Newcastle were outside the original watchlist. This forecast is an explicitly approved exception, not a validated application of the full methodology."
+    ],
+    "verdict": "Home win (1), recorded as a research-only sporting forecast.",
+    "sources": [
+      {
+        "label": "Opta Analyst — pre-match analysis and simulation",
+        "url": "https://theanalyst.com/articles/newcastle-vs-manchester-united-prediction-premier-league-12-2026"
+      },
+      {
+        "label": "TipsterArea — pre-match reference prices",
+        "url": "https://tipsterarea.com/matches/date-02-12-2026"
+      }
+    ],
+    "editorial_note": "Approved out-of-watchlist exception within the experimental Team Watchlist ledger. No calibrated MatchEdge probability or verified positive EV; incomplete three-match comparison. One virtual unit, no real stakes."
   }
 }

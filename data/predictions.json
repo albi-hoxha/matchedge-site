@@ -379,5 +379,37 @@
     "result_source_url": "https://www.livescore.mobi/football/2026-12-01/",
     "secondary_result_source_url": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-one",
     "settled_date": "2026-12-02"
+  },
+  {
+    "id": 14,
+    "match_date": "2026-12-02",
+    "kick_off_local": "21:15",
+    "timezone": "Europe/Tirane",
+    "competition": "Premier League",
+    "home_team": "Newcastle United",
+    "away_team": "Manchester United",
+    "market": "1X2",
+    "selection": "1",
+    "selected_team": "Newcastle United",
+    "decimal_odds": 2.4,
+    "market_odds_1x2": {
+      "home": 2.4,
+      "draw": 3.83,
+      "away": 2.77
+    },
+    "odds_source_url": "https://tipsterarea.com/matches/date-02-12-2026",
+    "odds_observed_at_local": "2026-12-02T20:05:16+01:00",
+    "odds_note": "Pre-match reference prices displayed by TipsterArea before scheduled kickoff; not verified executable quotes.",
+    "model_probability": null,
+    "ev_pct": null,
+    "research_only": true,
+    "model_version": "team-watchlist-v1",
+    "featured": true,
+    "status": "pending",
+    "final_home_goals": null,
+    "final_away_goals": null,
+    "net_units": null,
+    "stake_units": 1,
+    "saved_at_local": "2026-12-02T20:05:16+01:00"
   }
 ]
