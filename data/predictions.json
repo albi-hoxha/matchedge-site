@@ -405,11 +405,14 @@
     "research_only": true,
     "model_version": "team-watchlist-v1",
     "featured": true,
-    "status": "pending",
-    "final_home_goals": null,
-    "final_away_goals": null,
-    "net_units": null,
+    "status": "won",
+    "final_home_goals": 2,
+    "final_away_goals": 1,
+    "net_units": 1.4,
     "stake_units": 1,
-    "saved_at_local": "2026-12-02T20:05:16+01:00"
+    "saved_at_local": "2026-12-02T20:05:16+01:00",
+    "result_source_url": "https://www.skysports.com/football/newcastle-united-vs-manchester-united/report/559572",
+    "secondary_result_source_url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+    "settled_date": "2026-12-03"
   }
 ]
