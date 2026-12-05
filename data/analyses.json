@@ -565,5 +565,87 @@
       }
     ],
     "editorial_note": "Approved out-of-watchlist exception within the experimental Team Watchlist ledger. No calibrated MatchEdge probability or verified positive EV; incomplete three-match comparison. One virtual unit, no real stakes."
+  },
+  "15": {
+    "headline": "Leipzig's home strength and recent chance creation",
+    "summary": "The featured research forecast favours Leipzig based on recent attacking production and a perfect home league record, with a meaningful fatigue warning.",
+    "factors": [
+      {
+        "title": "Recent league performance",
+        "body": "The earlier three-match review recorded Leipzig averaging 21.7 shots, 7.7 on target and 3.38 xG, against Mainz's 11.3 shots, 3.7 on target and 1.17 xG. These descriptive statistics are not calibrated probabilities."
+      },
+      {
+        "title": "Home advantage",
+        "body": "Leipzig have won all five home league games this season. Mainz have struggled in recent away fixtures."
+      },
+      {
+        "title": "Team news",
+        "body": "Mainz defenders Kacper Potulski and Phillipp Mwene are reported injured; Leipzig also have squad absences."
+      }
+    ],
+    "risks": [
+      "Leipzig played nearly 120 minutes in the midweek cup tie against Leverkusen, increasing fatigue and rotation risk.",
+      "Mainz have a strong recent head-to-head record at Leipzig.",
+      "Confirmed starting lineups are unavailable; the 1.55 reference price implies a break-even probability of 64.5%, not a demonstrated edge."
+    ],
+    "verdict": "Home win (1). Experimental sporting forecast, not a guaranteed outcome or verified financial advantage.",
+    "sources": [
+      {
+        "label": "Sports Mole — match preview and midweek cup context",
+        "url": "https://www.sportsmole.co.uk/football/rb-leipzig/preview/rb-leipzig-vs-mainz-prediction-team-news-lineups_610487.html"
+      },
+      {
+        "label": "Football Whispers — home form and squad news",
+        "url": "https://footballwhispers.com/blog/rb-leipzig-vs-mainz-prediction-05-12-2026/"
+      },
+      {
+        "label": "TipsterArea — pre-match reference prices",
+        "url": "https://tipsterarea.com/matches/date-05-12-2026"
+      }
+    ],
+    "editorial_note": "Experimental Team Watchlist forecast. Descriptive statistics are from the earlier review; complete statistical coverage and starting lineups are not verified. One virtual unit per forecast; no real stakes."
+  },
+  "16": {
+    "headline": "League leaders Hajduk face a competitive away fixture",
+    "summary": "Hajduk's stronger season performance and four successive league wins support the away-win research hypothesis, subject to material away-form and squad uncertainty.",
+    "factors": [
+      {
+        "title": "League position and form",
+        "body": "Hajduk enter the round with 35 points and four consecutive league wins, while Slaven have 19 points."
+      },
+      {
+        "title": "Defensive and attacking comparison",
+        "body": "The earlier season-statistics review recorded Hajduk averaging 2.2 goals scored and 0.9 conceded per match, versus Slaven's 1.4 and 2.0. These are descriptive figures."
+      },
+      {
+        "title": "Preparation",
+        "body": "Hajduk's official pre-match coverage identifies a demanding away fixture. The coach warned about Slaven's quality and the congested schedule."
+      }
+    ],
+    "risks": [
+      "Slaven have a competitive home record; Hajduk's away record is less dominant than their overall position suggests.",
+      "Full recent-match metrics, all squad absences and confirmed starting lineups have not been verified.",
+      "The price of 1.73 implies a 57.8% break-even probability. No calibrated MatchEdge probability or verified positive expected value is available."
+    ],
+    "verdict": "Away win (2). Experimental sporting forecast, not a guaranteed outcome or verified financial advantage.",
+    "sources": [
+      {
+        "label": "Hajduk — official match preview",
+        "url": "https://hajduk.hr/vijest/hajduk-u-subotu-igra-protiv-slaven-belupa-u-koprivnici/18749"
+      },
+      {
+        "label": "Hajduk — official coach press conference",
+        "url": "https://hajduk.hr/vijest/trener-gonzalo-garcia-uoci-utakmice-slaven-belupo--hajduk/18750"
+      },
+      {
+        "label": "HNL — official fixture list",
+        "url": "https://www.hnl.hr/klubovi/hajduk/"
+      },
+      {
+        "label": "TipsterArea — pre-match reference prices",
+        "url": "https://tipsterarea.com/matches/date-05-12-2026"
+      }
+    ],
+    "editorial_note": "Experimental Team Watchlist forecast. Descriptive statistics are from the earlier review; complete statistical coverage and starting lineups are not verified. One virtual unit per forecast; no real stakes."
   }
 }
